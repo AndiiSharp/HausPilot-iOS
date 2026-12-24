@@ -1,0 +1,21 @@
+{
+  "appId": "de.hauspilot.ios",
+  "appName": "HausPilot",
+  "webDir": "www",
+  "backgroundColor": "#162330",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#162330",
+    "scrollEnabled": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 400,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#162330",
+      "showSpinner": false
+    }
+  }
+}
