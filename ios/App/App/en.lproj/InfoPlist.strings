@@ -1,3 +1,0 @@
-NSCameraUsageDescription = "HausPilot uses the camera to scan invoices and nameplates locally via OCR.";
-NSPhotoLibraryUsageDescription = "HausPilot imports selected photos locally.";
-NSFaceIDUsageDescription = "Use Face ID to unlock HausPilot.";

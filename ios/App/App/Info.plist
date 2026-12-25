@@ -7,15 +7,15 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>de</string>
 	<key>CFBundleLocalizations</key>
-	<array><string>de</string><string>en</string></array>
+	<array><string>de</string></array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>HausPilot nutzt die Kamera, um Handwerkerrechnungen und Hausdokumente zu scannen. Die Bilder bleiben auf deinem Gerät.</string>
+	<string>HausPilot nutzt die Kamera, um Rechnungen zu scannen und Mängel zu fotografieren. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>HausPilot liest von dir ausgewählte Fotos von Handwerkerrechnungen und Hausdokumenten ein. Die Bilder bleiben auf deinem Gerät.</string>
+	<string>HausPilot übernimmt von dir ausgewählte Fotos von Mängeln und Geräten. Die Bilder bleiben auf deinem Gerät.</string>
 	<key>NSFaceIDUsageDescription</key>
-	<string>Mit Face ID entsperrst du deine Verträge.</string>
+	<string>Mit Face ID entsperrst du HausPilot.</string>
 	<key>CFBundleDisplayName</key>
         <string>HausPilot</string>
 	<key>CFBundleExecutable</key>
